@@ -20,6 +20,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\CUDE.Abstractions\CUDE.Abstractions.csproj" />
     <ProjectReference Include="..\CUDE.Application.BusinessAccessLayer\CUDE.Application.BusinessAccessLayer.csproj" />
     <ProjectReference Include="..\CUDE.Domain\CUDE.Domain.csproj" />
   </ItemGroup>

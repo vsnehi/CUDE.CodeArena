@@ -34,4 +34,10 @@
     <Folder Include="Messaging\Kafka\" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\CUDE.Application.BusinessAccessLayer\CUDE.Application.BusinessAccessLayer.csproj" />
+    <ProjectReference Include="..\CUDE.CodeArena\CUDE.Api.csproj" />
+    <ProjectReference Include="..\CUDE.Infrastructure\CUDE.Infrastructure.csproj" />
+  </ItemGroup>
+
 </Project>

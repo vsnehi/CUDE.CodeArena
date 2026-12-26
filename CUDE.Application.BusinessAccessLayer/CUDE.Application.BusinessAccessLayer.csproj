@@ -7,6 +7,8 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\CUDE.Abstractions\CUDE.Abstractions.csproj" />
+    <ProjectReference Include="..\CUDE.Contracts\CUDE.Contracts.csproj" />
     <ProjectReference Include="..\CUDE.Domain\CUDE.Domain.csproj" />
   </ItemGroup>
 

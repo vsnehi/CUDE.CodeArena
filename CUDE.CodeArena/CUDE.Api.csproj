@@ -10,4 +10,10 @@
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="11.0.1" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\CUDE.Application.BusinessAccessLayer\CUDE.Application.BusinessAccessLayer.csproj" />
+    <ProjectReference Include="..\CUDE.Contracts\CUDE.Contracts.csproj" />
+    <ProjectReference Include="..\CUDE.Infrastructure\CUDE.Infrastructure.csproj" />
+  </ItemGroup>
+
 </Project>

@@ -28,4 +28,15 @@
     <Folder Include="DependencyRules\" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\CUDE.Abstractions\CUDE.Abstractions.csproj" />
+    <ProjectReference Include="..\CUDE.Application.BusinessAccessLayer\CUDE.Application.BusinessAccessLayer.csproj" />
+    <ProjectReference Include="..\CUDE.CodeArena\CUDE.Api.csproj" />
+    <ProjectReference Include="..\CUDE.Contracts\CUDE.Contracts.csproj" />
+    <ProjectReference Include="..\CUDE.Domain\CUDE.Domain.csproj" />
+    <ProjectReference Include="..\CUDE.Infrastructure\CUDE.Infrastructure.csproj" />
+    <ProjectReference Include="..\CUDE.IntegrationTests\CUDE.IntegrationTests.csproj" />
+    <ProjectReference Include="..\CUDE.UnitTests\CUDE.UnitTests.csproj" />
+  </ItemGroup>
+
 </Project>

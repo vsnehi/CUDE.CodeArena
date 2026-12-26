@@ -15,4 +15,8 @@
     <Folder Include="ValueObjects\" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\CUDE.Abstractions\CUDE.Abstractions.csproj" />
+  </ItemGroup>
+
 </Project>
