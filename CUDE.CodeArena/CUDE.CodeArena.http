@@ -1,0 +1,11 @@
+@CUDE.CodeArena_HostAddress = http://localhost:5167
+
+GET {{CUDE.CodeArena_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{CUDE.CodeArena_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

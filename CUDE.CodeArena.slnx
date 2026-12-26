@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/CUDE.Tests/">
+    <Project Path="CUDE.ArchitectureTests/CUDE.ArchitectureTests.csproj" />
+    <Project Path="CUDE.IntegrationTests/CUDE.IntegrationTests.csproj" />
+    <Project Path="CUDE.UnitTests/CUDE.UnitTests.csproj" />
+  </Folder>
+  <Project Path="CUDE.Abstractions/CUDE.Abstractions.csproj" />
+  <Project Path="CUDE.Application.BusinessAccessLayer/CUDE.Application.BusinessAccessLayer.csproj" />
+  <Project Path="CUDE.CodeArena/CUDE.Api.csproj" />
+  <Project Path="CUDE.Contracts/CUDE.Contracts.csproj" />
+  <Project Path="CUDE.Domain/CUDE.Domain.csproj" />
+  <Project Path="CUDE.Infrastructure/CUDE.Infrastructure.csproj" />
+</Solution>

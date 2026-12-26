@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CUDE.Domain\CUDE.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Abstractions\Messaging\" />
+    <Folder Include="Abstractions\Services\" />
+    <Folder Include="Abstractions\Persistence\" />
+    <Folder Include="Behaviours\" />
+    <Folder Include="Features\Authentication\" />
+    <Folder Include="Features\Contests\" />
+    <Folder Include="Features\Submissions\" />
+    <Folder Include="Features\Problems\" />
+    <Folder Include="Features\Users\" />
+    <Folder Include="Validators\" />
+    <Folder Include="Mappings\" />
+    <Folder Include="Common\" />
+  </ItemGroup>
+
+</Project>
